@@ -16,7 +16,7 @@ A simple and interactive quiz application built using HTML, CSS, and JavaScript.
 - JavaScript
 
 ## 🌐 Live Demo
-(Add your GitHub Pages link here)
+https://akanksha3783.github.io/Quiz-app/
 
 ## 📁 Project Structure
 quiz-app/
